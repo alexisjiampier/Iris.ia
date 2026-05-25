@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#000000"/>
+  <!-- Grid background -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,255,136,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#grid)"/>
+  <!-- Outer ring -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#00ff88" stroke-width="2" opacity="0.4" filter="url(#glow)"/>
+  <!-- Middle ring -->
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#00ff88" stroke-width="1" opacity="0.25"/>
+  <!-- Main circle -->
+  <circle cx="256" cy="256" r="130" fill="radial-gradient(circle, #001a0d, #000)"/>
+  <circle cx="256" cy="256" r="130" fill="none" stroke="#00ff88" stroke-width="3" filter="url(#glow2)" opacity="0.9"/>
+  <!-- Radial gradient fill -->
+  <radialGradient id="cgrad" cx="40%" cy="35%" r="60%">
+    <stop offset="0%" stop-color="#00ff88" stop-opacity="0.15"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.9"/>
+  </radialGradient>
+  <circle cx="256" cy="256" r="128" fill="url(#cgrad)"/>
+  <!-- Orbit dot top -->
+  <circle cx="256" cy="56" r="7" fill="#00ff88" filter="url(#glow2)"/>
+  <!-- Orbit dot bottom -->
+  <circle cx="256" cy="456" r="5" fill="#00ffcc" filter="url(#glow)"/>
+  <!-- IRIS text -->
+  <text x="256" y="282" text-anchor="middle" font-family="serif" font-weight="900" font-size="88" fill="none" stroke="#00ff88" stroke-width="2" filter="url(#glow2)" letter-spacing="8">IRIS</text>
+  <!-- Corner decorations -->
+  <line x1="60" y1="60" x2="100" y2="60" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="60" y1="60" x2="60" y2="100" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="452" y1="60" x2="412" y2="60" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="452" y1="60" x2="452" y2="100" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="60" y1="452" x2="100" y2="452" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="60" y1="452" x2="60" y2="412" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="452" y1="452" x2="412" y2="452" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+  <line x1="452" y1="452" x2="452" y2="412" stroke="#00ff88" stroke-width="2" opacity="0.5"/>
+</svg>
